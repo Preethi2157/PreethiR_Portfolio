@@ -1,0 +1,40 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('images/bg.jpg') no-repeat center center/cover;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+section h2 {
+  font-weight: bold;
+}
+.fixed-img {
+  height: 250px;        /* same height for all images */
+  object-fit: cover;    /* crops nicely without stretching */
+  width: 100%;
+}
+
+.project-img {
+  height: 260px;         /* same height for every image */
+  width: 100%;
+  object-fit: cover;     /* crop evenly */
+  border-radius: 10px;   /* optional aesthetic */
+}
+
+
+
+ /* .card-img-top{
+  height: 250px;
+  max-width:  150px;
+} */
+ /* .col-md-2{
+  width: 200px;
+  height: 200px;
+}  */
